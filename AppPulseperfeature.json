@@ -1,0 +1,443 @@
+{
+    "start": "-PT6H",
+    "periodOverride": "inherit",
+    "widgets": [
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 6,
+            "properties": {
+                "title": "HealthScore (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "yAxis": {
+                    "left": {
+                        "min": 0,
+                        "max": 100
+                    }
+                },
+                "metrics": [
+                    [ "AppPulse/Health", "HealthScore", "Host", "GLOBAL", { "label": "HealthScore" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 12,
+            "y": 0,
+            "width": 12,
+            "height": 6,
+            "properties": {
+                "title": "ETA (minutes, latest, Host=GLOBAL)",
+                "view": "singleValue",
+                "region": "us-east-1",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Health", "ETASeconds", "Host", "GLOBAL", { "id": "m_eta_sec", "visible": false } ],
+                    [ { "expression": "m_eta_sec/60", "label": "ETA (min)", "id": "e_eta_min", "stat": "Average" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 6,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: cpu-iowait (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "cpu_iowait", "Host", "GLOBAL", { "label": "cpu-iowait" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 8,
+            "y": 6,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: cpu-system (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "cpu_system", "Host", "GLOBAL", { "label": "cpu-system" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 16,
+            "y": 6,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: cpu-user (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "cpu_user", "Host", "GLOBAL", { "label": "cpu-user" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 12,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: disk-bytes-read (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "disk_bytes_read", "Host", "GLOBAL", { "label": "disk-bytes-read" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 8,
+            "y": 12,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: disk-bytes-written (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "disk_bytes_written", "Host", "GLOBAL", { "label": "disk-bytes-written" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 16,
+            "y": 12,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: disk-io-read (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "disk_io_read", "Host", "GLOBAL", { "label": "disk-io-read" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 18,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: disk-io-time (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "disk_io_time", "Host", "GLOBAL", { "label": "disk-io-time" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 8,
+            "y": 18,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: disk-io-write (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "disk_io_write", "Host", "GLOBAL", { "label": "disk-io-write" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 16,
+            "y": 18,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: load-15m (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "load_15m", "Host", "GLOBAL", { "label": "load-15m" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 24,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: load-1m (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "load_1m", "Host", "GLOBAL", { "label": "load-1m" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 8,
+            "y": 24,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: load-5m (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "load_5m", "Host", "GLOBAL", { "label": "load-5m" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 16,
+            "y": 24,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: server-up (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "server_up", "Host", "GLOBAL", { "label": "server-up" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 30,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-context-switch-rate (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_context_switch_rate", "Host", "GLOBAL", { "label": "sys-context-switch-rate" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 8,
+            "y": 30,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-fork-rate (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_fork_rate", "Host", "GLOBAL", { "label": "sys-fork-rate" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 16,
+            "y": 30,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-interrupt-rate (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_interrupt_rate", "Host", "GLOBAL", { "label": "sys-interrupt-rate" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 36,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-mem-available (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_mem_available", "Host", "GLOBAL", { "label": "sys-mem-available" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 8,
+            "y": 36,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-mem-buffered (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_mem_buffered", "Host", "GLOBAL", { "label": "sys-mem-buffered" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 16,
+            "y": 36,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-mem-cache (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_mem_cache", "Host", "GLOBAL", { "label": "sys-mem-cache" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 42,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-mem-free (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_mem_free", "Host", "GLOBAL", { "label": "sys-mem-free" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 8,
+            "y": 42,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-mem-swap-free (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_mem_swap_free", "Host", "GLOBAL", { "label": "sys-mem-swap-free" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 16,
+            "y": 42,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-mem-swap-total (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_mem_swap_total", "Host", "GLOBAL", { "label": "sys-mem-swap-total" } ]
+                ]
+            }
+        },
+        {
+            "type": "metric",
+            "x": 0,
+            "y": 48,
+            "width": 8,
+            "height": 6,
+            "properties": {
+                "title": "Feature: sys-mem-total (Host=GLOBAL)",
+                "view": "timeSeries",
+                "stacked": false,
+                "region": "us-east-1",
+                "stat": "Average",
+                "period": 60,
+                "metrics": [
+                    [ "AppPulse/Features", "sys_mem_total", "Host", "GLOBAL", { "label": "sys-mem-total" } ]
+                ]
+            }
+        }
+    ]
+}
